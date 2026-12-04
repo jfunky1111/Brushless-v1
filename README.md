@@ -27,10 +27,11 @@ This will hopefully be my first real working drone. Previously, I have built thi
 
 <img width="428" height="353" alt="image" src="https://github.com/user-attachments/assets/765f5f48-a031-4677-8088-cefa8c45082d" />
 
-
+ 
 <br>
 <br>
-## BOM
+ 
+BOM
 
 |Part                                                            |Type      |Quantity|Unit price (USD)|Line total (USD)|Link                                                                                       |Vendor               |Funding    |Notes                                                  |
 |----------------------------------------------------------------|----------|--------|----------------|----------------|-------------------------------------------------------------------------------------------|---------------------|-----------|-------------------------------------------------------|

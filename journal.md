@@ -3,7 +3,7 @@ title: "My First Drone"
 github: "https://github.com/jahames1111/Brushless-v1"
 description: "This will hopefully be my first real working drone. Previously, I have built things using brushed 8520 motors, but I could never get the drone to be light enough for those to work. This time, I will have a bigger budget and will be able to use brushless motors. "
 created_at: "2026-11-22"
-total_time: "17h"
+total_time: "17h 12m"
 ---
 
 # November 22, 2026: Shopping and initial planning and researching
@@ -80,3 +80,14 @@ I modded dRehmFlight (https://github.com/nickrehm/dRehmFlight/blob/master/Versio
 ![](https://fabricate.hackclub-assets.com/be644b8acb2aeba02bffb7a29a41975326a474a096731f55c9f0e45f9576c482/image-png/Screenshot%202026-11-24%20085110.png)
 
 **Total time spent: 6h**
+
+# December 4, 2026: Updated readme with better images and formatting
+<!-- fabricate:entry 4670 -->
+
+Added links to the Onshape files using ( )[ ] for the clickable links, and then did some research to figure out how to use 
+
+![](https://fabricate.hackclub-assets.com/dd960b56ff594a742d3ca4ea0e5d27c4c244f85878364dcaf5701e3654ed781c/image-png/image.png)
+ to make a space in between the image and the next link. Also added PCB and schematic screenshots.
+![](https://fabricate.hackclub-assets.com/13d0f6029af4afeb7734bf30694a18ed1ad61fbca1feea3cc5eb10ea92207c42/image-png/image.png)
+
+**Total time spent: 12m**

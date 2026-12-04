@@ -32,7 +32,6 @@ This will hopefully be my first real working drone. Previously, I have built thi
 
 
 
-# BOM (so far)
 |Part                                                            |Type      |Quantity|Unit price (USD)|Line total (USD)|Link                                                                                       |Vendor               |Funding    |Notes                                                  |
 |----------------------------------------------------------------|----------|--------|----------------|----------------|-------------------------------------------------------------------------------------------|---------------------|-----------|-------------------------------------------------------|
 |1203 6500KV 2-4S Brushless Motors (4PCS)                        |Part      |1       |39.99           |39.99           |https://www.amazon.com/SPARKHOBBY-Brushless-FPVRacer-Freestyle-Cinewhoop/dp/B0FF349Z37     |Amazon               |Grant      |4-pack 1.5mm shaft motors                              |

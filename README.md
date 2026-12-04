@@ -10,17 +10,15 @@ This will hopefully be my first real working drone. Previously, I have built thi
 [PCB](https://cad.onshape.com/documents/dc8006e672f3f91329fdcc5b) 
  
  <img width="244" height="189" alt="image" src="https://github.com/user-attachments/assets/c1153c74-f701-4319-a252-6f14aca258af" />
-  
- 
+\
 [Frame](https://cad.onshape.com/documents/e8c6850fa68e1cd546790438)
  
  <img width="347" height="298" alt="image" src="https://github.com/user-attachments/assets/ca0c91d2-33be-4c63-9167-588b550cdd13" />
-  
-  
+\
 [Full assembly](https://cad.onshape.com/documents/d17096ea64e2407efe53b08a)
- 
+
 <img width="428" height="353" alt="image" src="https://github.com/user-attachments/assets/765f5f48-a031-4677-8088-cefa8c45082d" />
- 
+ \
 
 # BOM (so far)
 |Part                                                            |Type      |Quantity|Unit price (USD)|Line total (USD)|Link                                                                                       |Vendor               |Funding    |Notes                                                  |

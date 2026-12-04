@@ -6,7 +6,7 @@ This will hopefully be my first real working drone. Previously, I have built thi
 
 
 3D: In github 3d folder, also Onshape links here:
- 
+ <br>
 [PCB](https://cad.onshape.com/documents/dc8006e672f3f91329fdcc5b) 
  
  <img width="244" height="189" alt="image" src="https://github.com/user-attachments/assets/c1153c74-f701-4319-a252-6f14aca258af" /><br>

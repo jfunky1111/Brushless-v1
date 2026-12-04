@@ -11,7 +11,7 @@ This will hopefully be my first real working drone. Previously, I have built thi
  
  <img width="244" height="189" alt="image" src="https://github.com/user-attachments/assets/c1153c74-f701-4319-a252-6f14aca258af" /><br>
 
-
+<br>
 
 
 
@@ -20,7 +20,7 @@ This will hopefully be my first real working drone. Previously, I have built thi
  <img width="347" height="298" alt="image" src="https://github.com/user-attachments/assets/ca0c91d2-33be-4c63-9167-588b550cdd13" /><br>
 
 
-
+<br>
 
 
 [Full assembly](https://cad.onshape.com/documents/d17096ea64e2407efe53b08a)

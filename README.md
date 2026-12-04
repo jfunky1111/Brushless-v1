@@ -8,10 +8,11 @@ This will hopefully be my first real working drone. Previously, I have built thi
 3D: In github 3d folder, also Onshape links here:
  
 [PCB](https://cad.onshape.com/documents/dc8006e672f3f91329fdcc5b) 
- 
+ <img width="244" height="189" alt="image" src="https://github.com/user-attachments/assets/c1153c74-f701-4319-a252-6f14aca258af" />
 [Frame](https://cad.onshape.com/documents/e8c6850fa68e1cd546790438)
- 
+ <img width="347" height="298" alt="image" src="https://github.com/user-attachments/assets/ca0c91d2-33be-4c63-9167-588b550cdd13" />
 [Full assembly](https://cad.onshape.com/documents/d17096ea64e2407efe53b08a)
+<img width="428" height="353" alt="image" src="https://github.com/user-attachments/assets/765f5f48-a031-4677-8088-cefa8c45082d" />
 
 # BOM (so far)
 |Part                                                            |Type      |Quantity|Unit price (USD)|Line total (USD)|Link                                                                                       |Vendor               |Funding    |Notes                                                  |
@@ -37,6 +38,7 @@ This will hopefully be my first real working drone. Previously, I have built thi
 
 
 # Wiring/Connections on PCB
+<img width="817" height="557" alt="image" src="https://github.com/user-attachments/assets/22ed9eca-f0fb-43b0-a009-f52385b80232" />
 
 | Net Name | Function / Signal | All Connected Pins |
 | :--- | :--- | :--- |
@@ -54,4 +56,5 @@ This will hopefully be my first real working drone. Previously, I have built thi
 | `tx` | UART (`D7` ➔ GPS `TX`) | `J1` Pin 7, `J9` Pin 3 |
 | `vadc` | Battery Voltage Sense | `J1` Pin 6, `J8` Pin 1 |
 | *No-Connect* | Unused Pins | `J1` Pin 4, `J1` Pin 5, `J5` Pin 2, `J5` Pin 3, `J6` Pin 2, `J6` Pin 3, `J7` Pin 1, `J7` Pin 2 |
+<img width="718" height="854" alt="image" src="https://github.com/user-attachments/assets/070a2ddc-b58e-45c5-92db-fa07ff3f9811" />
 
